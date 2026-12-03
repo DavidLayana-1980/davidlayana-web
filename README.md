@@ -7,9 +7,10 @@ Ecosistema web centralizado bajo una arquitectura de monorepo que integra un por
 ```text
 davidlayana-web/ (public_html)
 ├── index.html                  # Hub de distribución (Split-screen minimalista)
-├── estudio/                    # Subdominio: estudio.davidlayana.com
+├── studio/                    # Subdominio: studio.davidlayana.com
 │   └── wp-content/themes/
 │       └── custom-studio/      # Tema personalizado para desarrollo web y SEO
 └── shala/                      # Subdominio: shala.davidlayana.com
     └── wp-content/themes/
         └── tattva-shala/       # Tema personalizado para yoga y movimientos
+```
