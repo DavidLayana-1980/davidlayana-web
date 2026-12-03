@@ -7,18 +7,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400&display=swap"
       rel="stylesheet"
     />
     <style>
       :root {
-        --bg: #090a0f;
-        --card-bg: rgba(255, 255, 255, 0.03);
-        --card-border: rgba(255, 255, 255, 0.08);
-        --card-hover: rgba(255, 255, 255, 0.06);
-        --text-main: #f3f4f6;
-        --text-muted: #9ca3af;
-        --accent: #e5e7eb;
+        --bg: #f8f6f0;
+        --text: #1a1917;
+        --muted: #6b6760;
+        --border: #e6e2d6;
+        --accent: #c29b38; /* Acento amarillo/dorado editorial */
       }
 
       * {
@@ -30,147 +28,147 @@
       body {
         font-family: "Inter", sans-serif;
         background-color: var(--bg);
-        color: var(--text-main);
+        color: var(--text);
         min-height: 100vh;
         display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        padding: 2rem;
-      }
-
-      .container {
-        max-width: 1100px;
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 3rem;
+        justify-content: space-between;
+        padding: 4rem;
       }
 
       header {
-        text-align: left;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 2rem;
       }
 
-      header h1 {
-        font-size: clamp(1.75rem, 3vw, 2.5rem);
-        font-weight: 400;
-        letter-spacing: -0.03em;
+      header span {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--accent);
+        font-weight: 500;
+        display: block;
         margin-bottom: 0.5rem;
       }
 
-      header p {
-        color: var(--text-muted);
-        font-size: 1rem;
-        font-weight: 300;
+      header h1 {
+        font-family: "Instrument Serif", serif;
+        font-size: clamp(3rem, 5vw, 4.5rem);
+        font-weight: 400;
+        letter-spacing: -0.01em;
       }
 
-      .grid {
+      .main-nav {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 1.5rem;
+        gap: 4rem;
+        margin: 4rem 0;
       }
 
-      .card {
-        background: var(--card-bg);
-        border: 1px solid var(--card-border);
-        border-radius: 12px;
-        padding: 3rem 2.5rem;
+      .nav-item {
         text-decoration: none;
         color: inherit;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        min-height: 320px;
+        border-top: 1px solid var(--text);
+        padding-top: 1.5rem;
         transition:
-          background 0.3s ease,
-          transform 0.3s ease,
+          opacity 0.3s ease,
           border-color 0.3s ease;
       }
 
-      .card:hover {
-        background: var(--card-hover);
-        border-color: rgba(255, 255, 255, 0.2);
-        transform: translateY(-4px);
+      .nav-item:hover {
+        opacity: 0.7;
+        border-color: var(--accent);
       }
 
-      .card-tag {
+      .nav-item .meta {
         font-size: 0.75rem;
-        letter-spacing: 0.12em;
         text-transform: uppercase;
-        color: var(--text-muted);
-        font-weight: 500;
-      }
-
-      .card-content h2 {
-        font-size: clamp(1.8rem, 2.5vw, 2.2rem);
-        font-weight: 400;
-        letter-spacing: -0.02em;
-        margin-top: 2rem;
+        letter-spacing: 0.1em;
+        color: var(--muted);
         margin-bottom: 1rem;
       }
 
-      .card-content p {
-        color: var(--text-muted);
-        font-size: 0.95rem;
-        line-height: 1.6;
+      .nav-item h2 {
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
         font-weight: 300;
+        letter-spacing: -0.02em;
+        margin-bottom: 1rem;
       }
 
-      .card-footer {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        font-size: 0.875rem;
+      .nav-item p {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.5;
+        font-weight: 300;
+        margin-bottom: 2rem;
+      }
+
+      .nav-item .link-text {
+        font-size: 0.85rem;
         font-weight: 400;
-        margin-top: 2rem;
-        color: var(--accent);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--text);
+      }
+
+      footer {
+        border-top: 1px solid var(--border);
+        padding-top: 1.5rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
       }
 
       @media (max-width: 768px) {
-        .grid {
-          grid-template-columns: 1fr;
-        }
         body {
-          padding: 1.5rem;
+          padding: 2rem 1.5rem;
+        }
+        .main-nav {
+          grid-template-columns: 1fr;
+          gap: 3rem;
         }
       }
     </style>
   </head>
   <body>
-    <div class="container">
-      <header>
-        <h1>David Layana</h1>
-        <p>
-          Ecosistema digital de ingeniería web, estrategia y práctica
-          disciplinada.
-        </p>
-      </header>
+    <header>
+      <span>Portal Oficial</span>
+      <h1>David Layana</h1>
+    </header>
 
-      <div class="grid">
-        <a href="https://studio.davidlayana.com" class="card">
-          <span class="card-tag">01 / Desarrollo & Automatización</span>
-          <div class="card-content">
-            <h2>DavidLayana Studio</h2>
-            <p>
-              Arquitectura WordPress a medida, optimización SEO técnica e
-              integración de flujos con inteligencia artificial.
-            </p>
-          </div>
-          <div class="card-footer">Explorar estudio &rarr;</div>
-        </a>
+    <div class="main-nav">
+      <a href="https://studio.davidlayana.com" class="nav-item">
+        <div>
+          <div class="meta">01 — Ingeniería & Tecnología</div>
+          <h2>DavidLayana Studio</h2>
+          <p>
+            Desarrollo web a medida, arquitectura WordPress avanzada,
+            posicionamiento SEO técnico y automatización inteligente.
+          </p>
+        </div>
+        <span class="link-text">Acceder al estudio →</span>
+      </a>
 
-        <a href="https://shala.davidlayana.com" class="card">
-          <span class="card-tag">02 / Práctica & Movimiento</span>
-          <div class="card-content">
-            <h2>Tattva Shala</h2>
-            <p>
-              Instrucción especializada en Hatha y Ashtanga Vinyasa Yoga
-              enfocada en respiración, alineación y conciencia corporal.
-            </p>
-          </div>
-          <div class="card-footer">Explorar shala &rarr;</div>
-        </a>
-      </div>
+      <a href="https://shala.davidlayana.com" class="nav-item">
+        <div>
+          <div class="meta">02 — Práctica & Disciplina</div>
+          <h2>Tattva Shala</h2>
+          <p>
+            Enseñanza estructurada de Hatha Yoga y Ashtanga Vinyasa con enfoque
+            en respiración, alineación y quietud.
+          </p>
+        </div>
+        <span class="link-text">Acceder al shala →</span>
+      </a>
     </div>
+
+    <footer>
+      <p>© 2026 David Layana</p>
+      <p>Guayaquil, Ecuador</p>
+    </footer>
   </body>
 </html>
