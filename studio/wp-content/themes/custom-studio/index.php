@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
+
 <head>
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>David Layana — Freelance Designer & Developer</title>
   <?php wp_head(); ?>
 </head>
+
 <body <?php body_class(); ?>>
 
   <!-- Preloader interactivo con saludos internacionales -->
@@ -36,7 +38,7 @@
     <!-- Hero Section Principal -->
     <section class="hero-section">
       <div class="hero-container">
-        
+
         <!-- Píldora de Ubicación (Alineada al mismo nivel que Freelance) -->
         <div class="hero-location-pill">
           <span class="loc-text" id="userLocation">Located<br>in Ecuador</span>
@@ -57,9 +59,9 @@
 
         <!-- Retrato Central -->
         <div class="hero-portrait-wrapper">
-          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/profile.png" 
-               alt="David Layana" 
-               class="hero-portrait">
+          <img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/profile.png"
+            alt="David Layana"
+            class="hero-portrait">
         </div>
 
       </div>
@@ -67,8 +69,8 @@
       <!-- Marquesina Tipográfica Gigante (Delante de la silueta, sin recortes en descendentes) -->
       <div class="hero-slider-wrap" aria-hidden="true">
         <div class="hero-slider" id="heroSlider">
-          <p class="slider-text">Layana — David Layana — David Layana — David </p>
-          <p class="slider-text">Layana — David Layana — David Layana — David </p>
+          <p class="slider-text">David Layana — Web Studio — David Layana — Web Studio — </p>
+          <p class="slider-text">David Layana — Web Studio — David Layana — Web Studio — </p>
         </div>
       </div>
     </section>
@@ -79,4 +81,5 @@
 
   <?php wp_footer(); ?>
 </body>
+
 </html>
