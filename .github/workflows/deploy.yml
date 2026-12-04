@@ -1,4 +1,4 @@
-sname: Deploy Hub Root
+name: Deploy Hub Root
 
 on:
   push:
