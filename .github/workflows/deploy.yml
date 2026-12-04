@@ -1,5 +1,4 @@
-cat << 'EOF' > .github/workflows/deploy.yml
-name: Deploy Hub Root
+sname: Deploy Hub Root
 
 on:
   push:
